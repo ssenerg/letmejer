@@ -1,0 +1,4 @@
+/letmejer
+# never commit real phrases or shares
+*.txt
+!english.txt
